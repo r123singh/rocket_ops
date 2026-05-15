@@ -1,0 +1,20 @@
+1. Architect an event-driven multi-agent system for rocket launch operations, inspired by best practices in scalable agent coordination [source](https://www.confluent.io/blog/event-driven-multi-agent-systems/).
+2. Utilize the OpenAI Agents JS framework (https://github.com/openai/openai-agents-js) to implement modular, reactive agents.
+3. Implement a central Supervisor Agent responsible for orchestrating and monitoring the overall launch workflow.
+4. Develop 1-2 real-time Voice Operations Agents as sub-agents, capable of handling voice commands and relaying critical information.
+5. Define a shared event schema (e.g., JSON payloads) for agent communication, ensuring interoperability and extensibility.
+6. Core operational capabilities to support:
+    - Initiate and monitor rocket launch sequences
+    - Query and report real-time rocket system status
+    - Manage and announce countdowns to launch
+    - (Optional) Integrate additional agents for telemetry, safety checks, or anomaly detection
+7. Employ an event-driven architecture (e.g., blackboard or pub/sub pattern) to enable agents to react to commands and system events, ensuring robust coordination and scalability [source](https://www.confluent.io/blog/event-driven-multi-agent-systems/).
+8. Ensure all agent actions and events are logged immutably for traceability and system recovery.
+
+User Interface:
+
+The UI should evoke the atmosphere of a real rocket launch control room, featuring a prominent central display for mission status and a dedicated interface for interacting with the voice agent. Use clean, modern styles with appropriate fonts and a color palette inspired by actual control centers (e.g., dark backgrounds, accent lighting, and clear visual hierarchy). Prioritize simplicity and clarity, allowing users to observe agent activities and interactions directly through the interface, highlighting the system's event-driven intelligence.
+
+Tech Stack:
+- OpenAI Agents JS
+- Next.js framework
